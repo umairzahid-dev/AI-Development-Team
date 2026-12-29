@@ -15,7 +15,6 @@ from middlewares.authenticate import api_authenticate_key
 load_dotenv()
 engine()
 
-
 app = FastAPI()
 app.middleware("http")(api_authenticate_key)
 
